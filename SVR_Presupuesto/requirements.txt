@@ -1,0 +1,7 @@
+numpy
+scipy
+gurobipy>=12
+matplotlib
+pandas
+scikit-learn
+notebook
