@@ -6,7 +6,6 @@ Lo propuse en mi Trabajo de Fin de Grado, *Problemas de regresión con selecció
 
 ## El modelo
 
-
 ```math
 \begin{aligned}
 \min_{w,b,\xi,\xi^*,v}\quad & \tfrac12\lVert w\rVert^2 + C\sum_{i=1}^{n}(\xi_i+\xi_i^*) \\
@@ -27,7 +26,9 @@ pip install -r requirements.txt
 jupyter notebook ejemplo_sintetico.ipynb
 ```
 
-El cuaderno usa datos inventados en los que solo importan 5 de 20 variables. Con $B = 5$, el modelo encuentra exactamente esas 5 y obtiene mejor R² en test (0,954) que usándolas todas (0,931). Se ejecuta en unos segundos.
+El cuaderno usa datos inventados en los que solo importan 5 de 20 variables. Con $B = 5$, el modelo encuentra exactamente esas 5 y obtiene mejor R² en test (0,954) que usándolas todas (0,931).
+
+Al final se compara con el SVR lineal clásico en dos casos, con los hiperparámetros elegidos por validación cruzada: uno con pocas variables útiles, donde gana el modelo con presupuesto, y otro en el que todas aportan, donde gana el clásico. El cuaderno se ejecuta en menos de un minuto.
 
 Para usarlo con tus datos:
 
