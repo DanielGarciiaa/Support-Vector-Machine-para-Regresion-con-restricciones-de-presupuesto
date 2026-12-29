@@ -7,6 +7,7 @@ Lo propuse en mi Trabajo de Fin de Grado, *Problemas de regresión con selecció
 ## El modelo
 
 $$
+```math
 \begin{aligned}
 \min_{w,b,\xi,\xi^*,v}\quad & \tfrac12\lVert w\rVert^2 + C\sum_{i=1}^{n}(\xi_i+\xi_i^*) \\
 \text{s.a.}\quad & y_i-(w^\top x_i+b)\le \varepsilon+\xi_i, && i=1,\dots,n\\
@@ -15,6 +16,7 @@ $$
 & \textstyle\sum_{j} c_jv_j\le B\\
 & \xi_i,\xi_i^*\ge 0,\quad v_j\in\{0,1\}
 \end{aligned}
+```
 $$
 
 Cada variable $j$ tiene un coste $c_j$ y $v_j$ indica si se usa. Si todos los costes son 1, $B$ es el número máximo de variables.
